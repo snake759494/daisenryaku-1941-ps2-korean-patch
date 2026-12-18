@@ -1,0 +1,748 @@
+# 그림 속 글자. [그림] 다음 줄부터  상자번호|번호+번호|x,y,w,h = 한글 [;s 명조(도장)] [;w폭] [;v 세로]
+[system_briefing.agp/0_000_breefing01]
+0+1=브리핑
+2=자 금
+3=부대 수
+7=전 황
+9=승리 조건
+13=기술력 지원
+14=생 산
+15=부대 관리·변경
+17=병기 데이터베이스;n;w122
+20=저 장
+22=옵 션
+23=극비;s
+24=작전 개시
+[system_briefing.agp/1_000_sien01]
+0=기술력 지원
+1=지원액
+2=지원 총액
+3=공전 병기 기술력
+4=해전 병기 기술력
+5=육전 병기 기술력
+6=개조 기술력
+17=자 금
+[map_conversion.ag/_000_kaizou01]
+0=개 조
+520,20,94,17=획득 기술 목록
+3=부대 No.
+7=기수/내구
+8=연 료
+10=이동력
+11=색적 범위
+13=개조;s
+14=기술명
+15=기 술
+16=특 성
+17=자 금
+[map_cvsmenu.ag/_000_kaizou_m01]
+0=기술명
+1=개조 가격
+[map_equipment.ag/_000_buki_koukan01]
+0=무장 교환
+1=부대 No.
+5=기수/내구
+6=연 료
+8=이동력
+9=색적 범위
+11=교환;s
+12=대공
+13=대지
+14=대함
+15=대잠
+16=방 어
+17=무 장
+18=무기 명칭
+19=사정 범위 탄수
+20=대공
+21=대지
+22=대함
+23=대잠
+25=대 공
+26=공 격;l10
+27=대 지
+29=공 격;l10
+31=대 함
+32=공 격;l10
+33=대 잠
+35=공 격;l10
+[map_reserve.ag/_000_messe02_01]
+0=확 인
+[map_database.ag/_000_data_base01]
+0+1+4=병기 데이터베이스
+2=확인된 병기 수
+589,21,32,16=상세
+5=병기 타입
+6=병기명
+7=가 격
+8=생 산
+[map_database.ag/_004_data_base06]
+0=병기 타입
+[map_database.ag/_005_data_base07]
+0=병기명
+[map_database.ag/_006_data_base08]
+0=가 격
+[map_database.ag/_007_data_base09]
+0=생 산
+[map_detail.ag/_000_butai_busou01]
+0=좌측;s
+552,18,27,12=대잠
+581,12,31,15=우측;s
+53,18,48,20=열람;s
+3=대공
+4=대지
+5=대함
+6=방 어
+7=무 장
+8=무기 명칭
+9=사정 범위 탄수
+10=대공
+11=대지
+12=대함
+13=대잠
+15=대 공
+16=공 격;l10
+17=대 지
+19=공 격;l10
+21=대 함
+22=공 격;l10
+23=대 잠
+25=공 격;l10
+[map_detail.ag/_001_butai_gijyutu01]
+0=좌측;s
+1=우측;s
+53,18,48,20=열람;s
+3=기술명
+5=기 술
+6=특 성
+[map_detail.ag/_002_butai_tousai01]
+0=좌측;s
+1=우측;s
+53,18,48,20=열람;s
+3=탑재 부대 수
+6=탑 재
+7=부대명
+8=기
+9=연 료;r40
+10=무 장
+11=상 태
+[map_detail.ag/_003_butai_chikei01]
+0=좌측;s
+581,12,31,15=우측;s
+53,18,48,20=열람;s
+10=지형 데이터
+22=이동 비용
+23=방어 효과
+0=사령부;v
+1=거점;v
+2=레이더;v
+3=공항;v
+4=항구;v
+5=도로교량;v
+6=강;v
+7=평지;v
+8=황무지;v
+9=토치카;v
+10=암초;v
+11=숲;v
+12=삼림;v
+13=구릉;v
+14=산악;v
+15=얕은물;v
+16=바다;v
+[map_detail.ag/_004_heiki_02]
+0=무 장
+[map_detail.ag/_005_heiki_03]
+0=기 술
+[map_detail.ag/_006_heiki_04]
+0=탑 재
+[map_detail.ag/_007_heiki_05]
+0=지 형
+[map_takeoffs.ag/_000_tousai01]
+0=탑재 중;s
+1=부대명
+2=기
+4=무 장
+5=상 태
+[map_takeoffw.ag/_000_tousai2_01]
+0=탑재 중 부대;s
+1=부대명
+2=기
+4=무 장
+5=상 태
+[map_takeoffw.ag/_004_tousai2_05]
+0=부대명
+[map_takeoffw.ag/_005_tousai2_06]
+0=기
+[map_takeoffw.ag/_007_tousai2_08]
+0=무 장
+[map_takeoffw.ag/_008_tousai2_09]
+0=상 태
+[map_takeoffw.ag/_010_tousai2_11]
+0=병기명
+[map_takeoffw.ag/_011_tousai2_12]
+0=병기명
+[map_weapon_detail.ag/_000_heiki_01]
+48,20,74,18=병기 상세
+479,59,45,15=이전 병기
+533,59,45,15=다음 병기
+2=가 격
+3=생 산
+4=기수/내구
+5=연 료
+7=이동력
+8=색적 범위
+9=무 장
+10=기 술
+11=탑 재
+12=지 형
+[map_troopmenu.ag/_000_saihen_m01]
+0=무장 교환
+1=개 조
+2=부대명 변경
+3=폐 기
+[map_troopmenu.ag/_001_saihen_m02]
+0=무장 교환
+[map_troopmenu.ag/_002_saihen_m03]
+0=개 조
+[map_troopmenu.ag/_003_saihen_m04]
+0=부대명 변경
+[map_troopmenu.ag/_004_saihen_m05]
+0=폐 기
+[map_name.ag/_000_name01]
+0=부대명 입력
+511,85,129,17=부대명 입력 절차 용지;s
+4=입력;s
+8=한 글
+10=상용1
+12=상용2
+13=영 수
+14=기본값
+15=삭 제
+17=결 정
+[map_name.ag/_001_name02]
+0=부대명 변경
+511,85,129,17=부대명 변경 절차 용지;s
+3=변경;s
+5=한 글
+7=상용1
+9=상용2
+10=영 수
+11=기본값
+12=삭 제
+14=결 정
+[map_name.ag/_002_name03]
+0=한 글
+[map_name.ag/_003_name05]
+0=상용1
+[map_name.ag/_004_name06]
+0=상용2
+[map_name.ag/_005_name07]
+0=영 수
+[map_name.ag/_006_name08]
+0=기본값
+[map_name.ag/_007_name09]
+0=삭 제
+[map_name.ag/_008_name10]
+0=결 정
+[map_option.ag/_000_option01]
+0=옵 션
+1=사운드
+2=스테레오
+3=모노럴
+4=끄 기
+6=전투:플레이어
+7=리 얼
+8=간 이
+9=없 음
+10=전투:COM
+11=리 얼
+12=간 이
+13=없 음
+14=헥스 크기
+15=대
+16=소
+17=헥스 테두리
+18=표 시
+19=비표시
+21=부대명
+22=자 동
+23=수 동
+24=무기 선택
+25=자 동
+26=수 동
+27=HQ 맵:지형
+28=상세 표시
+29=육 해
+30=비표시
+31=HQ 맵:건물
+32=표 시
+33=점 멸
+34=비표시
+35=HQ 맵:부대
+36=표 시
+37=미행동
+38=비표시
+[map_option.ag/_001_option02]
+0=사운드
+[map_option.ag/_002_option03]
+0=전투:플레이어
+[map_option.ag/_003_option04]
+0=전투:COM
+[map_option.ag/_004_option05]
+0=헥스 크기
+[map_option.ag/_005_option06]
+0=헥스 테두리
+[map_option.ag/_006_option07]
+0=부대명
+[map_option.ag/_007_option08]
+0=무기 선택
+[map_option.ag/_008_option09]
+0=HQ 맵:지형
+[map_option.ag/_009_option10]
+0=HQ 맵:건물
+[map_option.ag/_010_option11]
+0=HQ 맵:부대
+[map_option.ag/_011_option12]
+0=스테레오
+[map_option.ag/_012_option13]
+0=모노럴
+[map_option.ag/_013_option14]
+0=끄 기
+[map_option.ag/_014_option15]
+0=리 얼
+[map_option.ag/_015_option16]
+0=간 이
+[map_option.ag/_016_option17]
+0=없 음
+[map_option.ag/_017_option21]
+0=대
+[map_option.ag/_018_option22]
+0=소
+[map_option.ag/_019_option23]
+0=표 시
+[map_option.ag/_020_option24]
+0=비표시
+[map_option.ag/_021_option25]
+0=자 동
+[map_option.ag/_022_option26]
+0=수 동
+[map_option.ag/_023_option29]
+0=상세 표시
+[map_option.ag/_024_option30]
+0=육 해
+[map_option.ag/_025_option33]
+0=점 멸
+[map_option.ag/_026_option36]
+0=미행동
+[map_producta.ag/_000_seisan01a]
+0=생 산
+589,21,32,16=상세
+2=자 금
+3=부대 수
+5=병기 타입
+6=병기명
+7=가 격
+[map_producta.ag/_004_seisan06]
+0=병기 타입
+[map_producta.ag/_005_seisan07]
+0=병기명
+[map_producta.ag/_006_seisan08]
+0=가 격
+[map_technology.ag/_000_gijyutu01]
+0+1=획득 기술 목록
+4=기술 분류
+5=기술명
+6=개조 가격
+[map_situation.ag/_000_jinei01]
+0=상황표
+4=진영명
+5=자 금
+6=수 입
+7=부대 수
+8=격파 수
+9=손해 수
+10=거 점
+11=공 항
+12=항 구
+13=레이더 기지
+14=소 속
+[map_troopLista.ag/_000_saihen01]
+0=부대 관리·변경
+1=부대 수
+589,21,32,16=상세
+4=병기 타입
+5=부대명
+6=기
+7=연 료;r40
+8=무 장
+9=상 태
+[map_troopLista.ag/_005_butai_hyo07]
+0=병기 타입
+[map_troopLista.ag/_006_butai_hyo08]
+0=부대명
+[map_troopLista.ag/_007_butai_hyo09]
+0=기
+[map_troopLista.ag/_008_butai_hyo10]
+0=연 료
+[map_troopLista.ag/_010_butai_hyo12]
+0=무 장
+[map_troopLista.ag/_011_butai_hyo13]
+0=상 태
+[map_troopLista.ag/_013_butai_hyo15]
+0=병기명
+[map_troopLista.ag/_014_butai_hyo16]
+0=병기명
+[map_troopListb.ag/_000_butai_hyo01]
+0=부대표
+1=전개 중 부대 수
+2=부대 수
+589,21,32,16=상세
+5=병기 타입
+6=부대명
+7=기
+8=연 료;r40
+9=무 장
+10=상 태
+[map_troop_detail.ag/_000_butai_01]
+48,20,74,18=부대 상세
+1=부대 No.
+479,59,45,15=이전 부대
+533,59,45,15=다음 부대
+6=기수/내구
+7=연 료
+9=이동력
+10=색적 범위
+11=무 장
+12=기 술
+13=탑 재
+14=지 형
+[battle_misc.agp/0_000_battle02]
+218,51,29,15=기수
+3=내구
+[battle_misc.agp/1_000_battle01]
+17,43,29,15=기수
+1=내구
+[battle_smisc.agp/0_000_kani_sentou01]
+262,86,68,17=전투 개시;s;B
+3=기수/내구
+[map_map.pck/0_000_chikei]
+0=방:
+[map_map.pck/0_001_syoki_m01]
+0=색
+[map_map.pck/0_002_butai01]
+0=연
+[map_map.pck/0_004_com_a01]
+17,17,73,13=메뉴 A;s
+1=HQ 맵
+2=상황표
+3=부대표
+4=저 장
+5=턴 종료
+58,101,203,16=버튼 : 메뉴 B로 전환;L;F
+[map_map.pck/0_005_com_b01]
+17,17,73,13=메뉴 B;s
+1=승리 조건
+2=기술표
+3=병기 DB
+4=철 수
+5=옵 션
+58,101,203,16=버튼 : 메뉴 A로 전환;L;F
+[map_map.pck/0_006_kani01]
+0=장
+1=특
+2=이
+3=연
+5=색
+6=탑
+8=무기 명칭
+9=사정
+10=범위
+11=탄수
+12=대공 대지 대함 대잠
+[map_map.pck/0_007_syoki01]
+0=HQ 맵
+1=부대표
+2=초기 배치 종료
+[map_map.pck/0_008_syoki_m02]
+0=초기 배치 중
+36,40,46,13=버튼 :;W;L
+35,53,75,13=메뉴 표시;L
+[map_map.pck/3_000_temp000]
+0=이동/전투
+[map_map.pck/3_001_temp010]
+0=발 진
+[map_map.pck/3_002_temp015]
+0=하 차
+[map_map.pck/3_003_temp020]
+0=무장 교환
+[map_map.pck/3_004_temp030]
+0=이동/전투
+[map_map.pck/3_005_temp040]
+0=발 진
+[map_map.pck/3_006_temp045]
+0=하 차
+[map_map.pck/3_007_temp050]
+0=무장 교환
+[map_map.pck/4_000_com_a02]
+0=상황표
+[map_map.pck/4_001_com_a03]
+0=HQ 맵
+[map_map.pck/4_002_com_a04]
+0=부대표
+[map_map.pck/4_003_com_a05]
+0=턴 종료
+[map_map.pck/4_004_com_a06]
+0=저 장
+[map_map.pck/4_005_com_b02]
+0=기술표
+[map_map.pck/4_006_com_b03]
+0=승리 조건
+[map_map.pck/4_007_com_b04]
+0=병기 DB
+[map_map.pck/4_008_com_b05]
+0=옵 션
+[map_map.pck/4_009_com_b06]
+0=철 수
+[map_map.pck/4_016_syoki02]
+0=HQ 맵
+[map_map.pck/4_017_syoki03]
+0=부대표
+[map_map.pck/4_018_syoki04]
+0=초기 배치 종료
+[map_map.pck/4_019_chimei01]
+@=사령부
+[map_map.pck/4_020_chimei02]
+@=거 점
+[map_map.pck/4_021_chimei03]
+@=레이더
+[map_map.pck/4_022_chimei04]
+@=공 항
+[map_map.pck/4_023_chimei05]
+@=항 구
+[map_map.pck/4_024_chimei06]
+@=도로(다리)
+[map_map.pck/4_025_chimei07]
+@=강
+[map_map.pck/4_026_chimei08]
+@=평 지
+[map_map.pck/4_027_chimei09]
+@=황무지
+[map_map.pck/4_028_chimei10]
+@=토치카
+[map_map.pck/4_029_chimei11]
+@=암 초
+[map_map.pck/4_030_chimei12]
+@=숲
+[map_map.pck/4_031_chimei13]
+@=삼 림
+[map_map.pck/4_032_chimei14]
+@=구 릉
+[map_map.pck/4_033_chimei15]
+@=산 악
+[map_map.pck/4_034_chimei16]
+@=얕은 바다
+[map_map.pck/4_035_chimei17]
+@=바 다
+[map_map.pck/5_000_kuni01]
+0=진영 정보;s
+4=진영명
+5=자 금
+6=소 속
+[map_map.pck/5_001_senryou01]
+0=확 인
+[map_map.pck/5_002_hojyuu01]
+0=보충 확인;s
+2=확 인
+[map_map.pck/5_003_lebel_up01]
+0=레벨 업;s
+1=부대 No.
+5=대공
+6=대지
+7=대함
+8=대잠
+9=방어력
+10=이동력
+11=최대 공격력
+12=확 인
+[map_map.pck/5_004_turn01]
+0=턴 개시
+1=준비;s
+3=수 입
+4=자 금
+[map_map.pck/5_005_syutoku01]
+0=개조 기술 획득;s
+2=확 인
+[map_map.pck/5_006_hs_m01]
+0=배 치
+1=생 산
+[map_map.pck/5_007_buki_sentaku01]
+0=공격 무기 선택;s
+1=사정 범위 탄수
+[map_map.pck/5_008_sikou01]
+0=사고 중
+[map_map.pck/6_003_hs_m02]
+0=배 치
+[map_map.pck/6_004_hs_m03]
+0=생 산
+[map_mapcmn.pck/4_000_butai_busou02]
+0=대 공
+[map_mapcmn.pck/4_001_butai_busou03]
+0=대 지
+[map_mapcmn.pck/4_002_butai_busou04]
+0=대 함
+[map_mapcmn.pck/4_003_butai_busou05]
+0=대 잠
+[map_mapcmn.pck/7_000_lebel_up02]
+0=확 인
+[map_mapcmn.pck/7_001_messe_1s02]
+0=예
+[map_mapcmn.pck/7_002_messe_1s03]
+0=아니요
+[map_mapcmn.pck/8_000_b_icon01]
+=대 공
+[map_mapcmn.pck/8_001_b_icon02]
+=대 지
+[map_mapcmn.pck/8_002_b_icon03]
+=대 함
+[map_mapcmn.pck/8_003_b_icon04]
+=대 잠
+[map_mapcmn.pck/9_000_messe_1s01]
+0=예
+1=아니요
+[map_mapcmn.pck/9_001_messe05_01]
+0=예
+1=아니요
+[map_mapcmn.pck/9_002_messe_2s01]
+0=확 인
+[map_mapcmn.pck/9_004_jyouken01]
+0=승리 조건;s
+1=확 인
+[map_mapcmn.pck/3_002_icon04]
+#=잠
+[map_mapcmn.pck/3_003_icon05]
+#=초
+[map_mapcmn.pck/3_004_icon06]
+#=점
+[map_mapcmn.pck/3_005_icon07]
+#=보
+[map_mapcmn.pck/3_006_icon03]
+#=탑
+[map_mapcmn.pck/3_007_icon02]
+#=수
+[map_mapcmn.pck/3_008_icon01]
+#=착
+[map_mapcmn.pck/5_000_icon10]
+#=완
+[map_mapcmn.pck/5_001_icon12]
+#=탑
+[map_mapcmn.pck/5_002_icon08]
+#=대
+[map_mapcmn.pck/5_003_icon11]
+#=수
+[map_mapcmn.pck/5_004_icon12]
+#=탑
+[map_mapcmn.pck/5_005_icon09]
+#=불
+[system_aratio.agp/0_000_tassei01]
+0=시나리오 달성률
+471,62,56,16=대승리;W;L
+471,81,42,16=승리;W;L
+471,99,66,16=작전 실패;W;L
+[system_aratio.agp/3_000_tassei_m01]
+1=클리어 턴 수
+4+5=적 부대 격파 수
+6+7=아군 부대 손해 수
+[system_aratio.agp/4_000_tassei_m02]
+1=클리어 턴 수
+2+3=적 부대 격파 수
+4+5=아군 부대 손해 수
+[system_memc.agp/0_000_load01]
+46,20,54,18=로 드
+357,16,216,14=로드할 데이터를 선택해 주십시오.
+371,31,70,14=버튼:결정;L
+461,31,107,14=버튼:취소;L
+[system_memc.agp/1_000_save01]
+46,20,52,18=세이브
+357,16,216,14=세이브할 데이터를 선택해 주십시오.
+371,31,70,14=버튼:결정;L
+461,31,107,14=버튼:취소;L
+[system_memc.agp/10_000_messe03_03]
+0=아니요
+[system_memc.agp/6_000_messe02_01]
+0=확 인
+[system_memc.agp/7_000_messe02_02]
+0=확 인
+[system_memc.agp/8_000_messe03_01]
+0=예
+1=아니요
+[system_memc.agp/9_000_messe03_02]
+0=예
+[system_yesno00.agp/0_000_messe05_01]
+0=예
+1=아니요
+[system_yesno00.agp/1_000_messe05_02]
+0=예
+[system_yesno00.agp/2_000_messe05_03]
+0=아니요
+[map_map_static.ag/_001_syoki_m01]
+0=색
+[system_briefing.agc/00]
+0=전 황
+[system_briefing.agc/01]
+0=승리 조건
+[system_briefing.agc/02]
+0=기술력 지원
+[system_briefing.agc/03]
+0=생 산
+[system_briefing.agc/04]
+0=부대 관리·변경
+[system_briefing.agc/05]
+0=병기 데이터베이스;n;w122
+[system_briefing.agc/06]
+0=저 장
+[system_briefing.agc/07]
+0=옵 션
+[system_briefing.agc/08]
+0=작전 개시
+[system_briefing.agc/11]
+0+1=신병기 수령;s
+2=기밀;s
+3=확 인
+[system_briefing.agc/12]
+0=확 인
+[system_briefing.agc/14]
+0=지원금
+52,66,71,17=: 자리 선택;W;n;f
+148,66,71,17=: 숫자 선택;W;n;f
+240,66,86,17=버튼 : 결정;W;n;f
+[system_briefing.agc/16]
+0=예
+1=아니요
+[system_briefing.agc/17]
+0=예
+[system_briefing.agc/18]
+0=아니요
+[system_briefing.agc/19]
+0=확 인
+[system_briefing.agc/20]
+0=확 인
+[system_ending.agc/00]
+0=예
+1=아니요
+[system_ending.agc/01]
+0=예
+[system_ending.agc/02]
+0=아니요
+[system_result.agc/00]
+0=승리 보수;s
+1=자 금
+2=보상금
+3=확 인
+[system_result.agc/01]
+0=확 인
+[system_result.agc/02]
+0=개조 기술 획득;s
+2=확 인
+[system_result.agc/03]
+0=확 인
