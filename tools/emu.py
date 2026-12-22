@@ -13,7 +13,7 @@ ALIAS = {'lr':'D','ll':'A','lu':'W','ld':'S','o': 'L', 'x': 'K', 'tri': 'I', 'sq
 
 def start(iso, extra=()):
     stop()
-    return subprocess.Popen([EXE, '-fastboot', '-batch', *extra, '--', os.path.abspath(iso)], cwd=EMU)
+    return subprocess.Popen([EXE, *(['-slowboot'] if os.environ.get('SLOW') else ['-fastboot']), '-batch', *extra, '--', os.path.abspath(iso)], cwd=EMU)
 
 def stop():
     subprocess.run(['taskkill', '/f', '/im', 'pcsx2-d41.exe'], capture_output=True)
@@ -202,7 +202,7 @@ def boot2(iso, wait=20):
     import pine as _p
     for _ in range(30):   # ELF 로드 뒤 scePadRead 코드가 보이면 훅 설치
         try:
-            if _p.P().read(0x11b048,4)==bytes.fromhex('2d388000'): pad.install(); break
+            if _p.P().read(0x11b048,4)[:4]==bytes.fromhex('2d388000'): pad.install(); break
         except Exception: pass
         time.sleep(1)
 

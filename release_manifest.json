@@ -1,13 +1,14 @@
 {
- "version": "v1.0",
- "date": "2026-12-18",
+ "version": "v1.1",
+ "date": "2026-12-22",
  "game": "Daisenryaku 1941 - Gyakuten no Taiheiyou (Japan) / SLPS-20228 / PS2",
  "assets": [
-  "Daisenryaku_1941_KO_v1.0.xdelta",
+  "Daisenryaku_1941_KO_v1.1.xdelta",
+  "Daisenryaku_1941_KO_v1.1_ISO.xdelta",
   "SLPS-20228_C878FD5A.pnach",
   "SLPS-20228_DC7AC5A7.pnach"
  ],
- "xdelta_options": "xdelta3 -e -0 (no compression)",
+ "xdelta_options": "xdelta3 -e -1 -S none -B 536870912",
  "src": {
   "size": 336825216,
   "md5": "be535261434be16167545cf440c9a1be",
@@ -16,15 +17,15 @@
  },
  "out": {
   "size": 336825216,
-  "md5": "287b419fb35af3073985f2eba18ba57f",
-  "sha1": "4c25a572e5880f1eac507530a541bd951603a590",
-  "sha256": "c00b7f8b1265efe4f32386b20d20298b668293c1e43a651f9fc70f357300d6cc"
+  "md5": "91b78319b504ded82c8ace4bd85eec80",
+  "sha1": "53b60fbf5638be9530a79fa18d303285b97b7f97",
+  "sha256": "1142e76a9b5dfef5876eacaa0a6236b9d55101e4b4c534313357b47bb9fb2344"
  },
  "patch": {
-  "size": 79385515,
-  "md5": "b27fece5ec6fc8ced77a232a00ea7b57",
-  "sha1": "daefdba27523640353f1a93d368508a82e2ae973",
-  "sha256": "fb325aad6f2b024ddd2fd10e271e7f02d19f709fb0a8f4b099cd58cc130607a9"
+  "size": 84018763,
+  "md5": "40c8eefed3626e45471d334b3c9b0968",
+  "sha1": "b46bb962681e8dde3a323536171b849935a03788",
+  "sha256": "5046b0840da0bea330ad8f7a9b6dcfc9a46e184b945e31fb336b353f76853924"
  },
  "pnach_korean_C878FD5A": {
   "size": 5826,
@@ -35,5 +36,17 @@
   "size": 5824,
   "md5": "e949c8ab31452b89ee43a974966c65c3",
   "sha256": "4f3ac4084a769164b633e794b1d6e74985c14e452493a6141a5e89e048d00564"
+ },
+ "out_iso": {
+  "size": 293289984,
+  "md5": "28b29010f990bb0efdbc51e1d8bf804c",
+  "sha1": "c119f0570443660ba9ce3a76445520a2515d5984",
+  "sha256": "717f345c43a774e2e0071123bbf3cbc9cc2d5ccf13463e8d6f9f03bc64444c72"
+ },
+ "patch_iso": {
+  "size": 68256183,
+  "md5": "f874dda3eacb639e1f66c974d9b28a8b",
+  "sha1": "42ee35689b98935a54ccd70a5d2b85a816c82344",
+  "sha256": "69a54576bd6dcf8df63fc82ea2893d4ab8dd60a9c9e7d4dd2a60b89cba7cca10"
  }
 }

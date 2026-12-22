@@ -8,7 +8,9 @@ $env:PYTHONUTF8=1
 python tools/movie.py                 # 오프닝·뉴 게임·스태프롤 자막 영상
 python tools/elfx.py > work/elf_src.tsv  # 실행 파일 문자열 목록
 python tools/build.py                 # (Korean).bin 생성
-xdelta3 -e -0 -S none -f -s 'Daisenryaku 1941 - Gyakuten no Taiheiyou (Japan).bin' 'Daisenryaku 1941 - Gyakuten no Taiheiyou (Korean).bin' Daisenryaku_1941_KO_v1.0.xdelta
+python tools/mkiso.py                 # (Korean).iso 생성 (실기 로더용)
+xdelta3 -e -1 -S none -B 536870912 -f -s 'Daisenryaku 1941 - Gyakuten no Taiheiyou (Japan).bin' 'Daisenryaku 1941 - Gyakuten no Taiheiyou (Korean).bin' Daisenryaku_1941_KO_v1.1.xdelta
+xdelta3 -e -1 -S none -B 536870912 -f -s 'Daisenryaku 1941 - Gyakuten no Taiheiyou (Japan).bin' 'Daisenryaku 1941 - Gyakuten no Taiheiyou (Korean).iso' Daisenryaku_1941_KO_v1.1_ISO.xdelta
 ```
 
 빌드 로그에 「이동」이 나오면 안 된다(오프닝 영상 데이터가 원래 자리를 넘으면 부팅이 멈춘다). 원문 대조 자료는 일본어 원문이 들어 있어 저장소에 넣지 않았다. 이 저장소만으로는 바로 빌드되지 않으며, 제작 방법을 살펴보기 위한 자료다.

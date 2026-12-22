@@ -1,7 +1,7 @@
 """전체 빌드: python tools/build.py  → 원본과 같은 폴더에 (Korean).bin/.cue"""
 import os,sys,shutil,struct,numpy as np
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-import cdbin,ptfs,eccn,ko,text
+import cdbin,ptfs,eccn,ko,text,remux
 R=ko.R
 def main():
     src=cdbin.src();dst=src.replace('(Japan)','(Korean)')
@@ -33,7 +33,7 @@ def main():
     for m in ('OPENING','NEWGAME','CREDIT'):
         p=R+'/work/mov/%s.PSS'%m
         if os.path.exists(p):
-            l,z,_=cd.files['MOVIE/%s.PSS'%m];d=open(p,'rb').read();assert len(d)==z,(m,len(d),z);put(l,d)
+            l,z,_=cd.files['MOVIE/%s.PSS'%m];o=cd.read(l,z);d=remux.mux(o,remux.clean(remux.es_of(open(p,'rb').read())),m);assert len(d)==z,(m,len(d),z);put(l,d)
     if not os.path.exists(dst) or os.path.getsize(dst)!=os.path.getsize(src): shutil.copyfile(src,dst)
     st=R+'/work/built.lst';old=set(map(int,open(st).read().split())) if os.path.exists(st) and os.path.exists(dst) else set()
     f=open(dst,'r+b')
